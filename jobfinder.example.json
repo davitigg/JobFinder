@@ -1,0 +1,28 @@
+{
+  "Applying": {
+    "CvPath": "cv/cv.pdf",
+    "DefaultLanguage": "en",
+    "Templates": {
+      "en": "Hello,\n\nPlease find attached my CV for the {position} position. Thank you for considering my application.\n\nKind regards,\nYour Name"
+    }
+  },
+  "Scoring": {
+    "Provider": "ClaudeCode",
+    "ClaudeCode": {
+      "Model": "sonnet"
+    }
+  },
+  "Fetching": {
+    "HrGe": {
+      "Enabled": true,
+      "SpecializationCodes": [ "738" ]
+    },
+    "JobsGe": {
+      "Enabled": true,
+      "CategoryId": 6
+    },
+    "LinkedIn": {
+      "Enabled": false
+    }
+  }
+}

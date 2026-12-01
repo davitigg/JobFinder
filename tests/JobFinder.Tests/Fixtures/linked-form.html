@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="utf-8">
+<title>.NET დეველოპერი - მაგალითი ბანკი</title>
+<meta property="og:title" content=".NET დეველოპერი">
+<!-- A made-up hiring page in the shape of a server-rendered recruiting site (2026-11): no main or article
+     element, and the whole job text inside the application form, next to its buttons and inputs. -->
+<style>.top { padding: 10px; } .jobs-page-container { margin: auto; }</style>
+<script>var siteConfig = { language: "ka" };</script>
+</head>
+<body>
+<div class="top">
+	<div class="header-btn-group">
+		<button type="button">შესვლა</button>
+		<button type="button">EN</button>
+	</div>
+</div>
+<div class="content_main jobs-page-container">
+	<form method="post" action="/apply/900201" id="apply-form">
+		<div class="jobs-header-block">
+			<p><strong>.NET დეველოპერი</strong></p>
+			<p>მაგალითი ბანკი · თბილისი</p>
+		</div>
+		<div class="job-description">
+			<p>მაგალითი ბანკი ეძებს .NET დეველოპერს, რომელიც შეუერთდება ციფრული არხების გუნდს და იმუშავებს ინტერნეტ ბანკის სერვისებზე.</p>
+			<p><strong>ძირითადი მოთხოვნები:</strong></p>
+			<ul>
+				<li>C#-სა და .NET-ზე მუშაობის მინიმუმ ორწლიანი გამოცდილება;</li>
+				<li>SQL-ისა და რელაციური მონაცემთა ბაზების ცოდნა;</li>
+				<li>REST API-ების შექმნის გამოცდილება.</li>
+			</ul>
+			<p><strong>ჩვენ გთავაზობთ:</strong></p>
+			<ul>
+				<li>კონკურენტულ ანაზღაურებას;</li>
+				<li>ჯანმრთელობის დაზღვევას.</li>
+			</ul>
+		</div>
+		<label for="cv">რეზიუმე</label>
+		<input type="file" id="cv" name="cv">
+		<button type="submit">რეზიუმეს გაგზავნა</button>
+	</form>
+</div>
+<script>document.getElementById("apply-form").addEventListener("submit", function () { });</script>
+</body>
+</html>

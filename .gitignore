@@ -1,0 +1,26 @@
+.env
+*.env
+!.env.example
+
+# Personal data, root-level only (git on Windows ignores case, so an unanchored "data/" also hides src/**/Data/).
+/cv/
+/data/
+
+bin/
+obj/
+# The installed copy the listener and the scheduled runs use; build with dotnet publish.
+/release/
+.vs/
+.idea/
+*.user
+TestResults/
+
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Your own settings; jobfinder.example.json shows the shape.
+/jobfinder.json

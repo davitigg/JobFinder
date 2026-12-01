@@ -1,0 +1,37 @@
+# Copy to cv/profile.yaml and replace everything. The scoring model reads the whole file;
+# the app itself reads only person.name, the sender name of application emails.
+person:
+  name: Your Name
+  location: Tbilisi, Georgia
+  languages:
+    - { language: Georgian, level: Native }
+    - { language: English, level: B2 }
+
+job_preferences:
+  target_roles:
+    primary: [Backend Java Developer]
+    acceptable: [Full-Stack Developer (Java), Kotlin Developer]
+  work_mode: any
+  hard_constraints:
+    - Must be open to someone working from Georgia. Jobs that require relocation are ineligible unless they sponsor it.
+  # Optional: without it the model uses a generic guide built on target_roles.
+  score_guide:
+    - "80-100: a backend Java role, mid or senior, with most requirements met"
+    - "60-79: full-stack Java, or a Java role with real gaps"
+    - "40-59: other backend development"
+    - "20-39: technical but not development: QA, BI, administration"
+    - "0-19: not software work"
+
+experience_years: 4
+
+experience:
+  - company: Example Bank
+    title: Java Developer
+    period: 2022 - present
+    highlights:
+      - Payment APIs in Spring Boot and PostgreSQL
+
+skills: [Java, Spring Boot, PostgreSQL, Kafka, Docker]
+
+# What you have not done; the model counts these as gaps, never as strengths.
+do_not_claim: [Kubernetes in production]
